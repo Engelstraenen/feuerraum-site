@@ -391,3 +391,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 @media (min-width:900px){.b-film{-webkit-mask-image:linear-gradient(90deg,transparent,#000 calc(var(--m,0)*9%),#000 calc(100% - var(--m,0)*9%),transparent),linear-gradient(transparent,#000 calc(var(--m,0)*7%),#000 calc(100% - var(--m,0)*10%),transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 calc(var(--m,0)*9%),#000 calc(100% - var(--m,0)*9%),transparent),linear-gradient(transparent,#000 calc(var(--m,0)*7%),#000 calc(100% - var(--m,0)*10%),transparent);mask-composite:intersect}}
 
 #ablauf.ohne-fotos .schritt.foto img{display:none}
+/* Handy-Nachbesserung 07.12.2026 (Masterfile V2.96): kein Querscroll im Rechner, Skip-Link sauber versteckt */
+.skip{left:8px;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap;padding:0}
+.skip:focus{clip-path:none;width:auto;height:auto;padding:10px 14px}
+@media (max-width:900px){.rechner{grid-template-columns:minmax(0,1fr)}.rechner>*{min-width:0}}
