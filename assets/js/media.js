@@ -1,1 +1,1 @@
-window.FR_VID = { explode: 'assets/vid/explode.mp4', feuer: 'assets/vid/feuer.mp4', werkstatt: 'assets/vid/werkstatt.mp4' };
+window.FR_VID = { explode: 'assets/vid/explode.mp4', feuer: 'assets/vid/feuer.mp4', werkstatt: 'assets/vid/werkstatt-' + (matchMedia('(max-width: 767px) and (min-height: 501px)').matches ? 'm' : 'd') + '.mp4?v=20261207' }; /* Werkstatt: Handy hochkant eigene 9:16-Datei */
